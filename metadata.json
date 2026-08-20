@@ -1,0 +1,8 @@
+{
+  "name": "Ai 2027 Camera",
+  "description": "A smart camera app with real-time AI object identification, age estimation, live beauty filters, built-in photo editor studio, 4K recording, and manual controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

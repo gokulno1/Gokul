@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Ambient 3D Drop Shadow underneath Camera Body -->
+    <path
+        android:fillColor="#55000000"
+        android:pathData="M26,44 C26,38 30,34 36,34 L72,34 C78,34 82,38 82,44 L82,74 C82,82 76,86 68,86 L40,86 C32,86 26,82 26,74 Z" />
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M24,46 C24,38 29,32 37,32 L71,32 C79,32 84,38 84,46 L84,76 C84,84 77,88 69,88 L39,88 C31,88 24,84 24,76 Z" />
+
+    <!-- 2. 3D Shutter Button (Top-Right Cylinder) -->
+    <!-- Shutter Base & Shadow -->
+    <path
+        android:fillColor="#1A233A"
+        android:pathData="M67,29 L75,29 C76.5,29 77.5,30 77.5,31.5 L77.5,35 L64.5,35 L64.5,31.5 C64.5,30 65.5,29 67,29 Z" />
+    <!-- Shutter Cylinder Top Gradient -->
+    <path android:pathData="M66,28 L74,28 C75.5,28 76.5,29 76.5,30.5 L76.5,33 L63.5,33 L63.5,30.5 C63.5,29 64.5,28 66,28 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="64"
+                android:startY="28"
+                android:endX="76"
+                android:endY="33"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF5252" />
+                <item android:offset="0.5" android:color="#E53935" />
+                <item android:offset="1.0" android:color="#B71C1C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Shutter Cap Specular Highlight -->
+    <path
+        android:fillColor="#88FFFFFF"
+        android:pathData="M67,29 L73,29 C74,29 74.5,29.5 74.5,30 L65.5,30 C65.5,29.5 66,29 67,29 Z" />
+
+    <!-- 3. 3D Flash / Sensor Housing (Top-Left) -->
+    <path android:pathData="M34,30 L44,30 C45,30 46,31 46,32 L46,35 L32,35 L32,32 C32,31 33,30 34,30 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="30"
+                android:endX="46"
+                android:endY="35"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#3A4A6D" />
+                <item android:offset="1.0" android:color="#1A2234" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 4. Main 3D Camera Body -->
+    <path android:pathData="M27,42 C27,36 31,33 37,33 L71,33 C77,33 81,36 81,42 L81,72 C81,78 77,81 71,81 L37,81 C31,81 27,78 27,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="32"
+                android:endX="78"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2A3756" />
+                <item android:offset="0.4" android:color="#1B243B" />
+                <item android:offset="1.0" android:color="#0F1524" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 5. 3D Body Bevel & Top Rim Highlight -->
+    <path android:pathData="M37,33.5 L71,33.5 C76.5,33.5 80.5,36.5 80.5,42 L80.5,44 C80.5,38.5 76.5,35.5 71,35.5 L37,35.5 C31.5,35.5 27.5,38.5 27.5,44 L27.5,42 C27.5,36.5 31.5,33.5 37,33.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="27"
+                android:startY="34"
+                android:endX="81"
+                android:endY="34"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#33FFFFFF" />
+                <item android:offset="0.5" android:color="#99FFFFFF" />
+                <item android:offset="1.0" android:color="#22FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 6. 3D Frosted Glass Bottom Grip Plate -->
+    <path android:pathData="M27,55 L81,55 L81,72 C81,78 77,81 71,81 L37,81 C31,81 27,78 27,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="27"
+                android:startY="55"
+                android:endX="81"
+                android:endY="81"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#08FFFFFF" />
+                <item android:offset="1.0" android:color="#1A00E5FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 7. Optical Flash / LiDAR Dot (3D Amber/Gold Jewel) -->
+    <path
+        android:fillColor="#151D2E"
+        android:pathData="M35,42 m-3.5,0 a3.5,3.5 0 1,1 7,0 a3.5,3.5 0 1,1 -7,0" />
+    <path android:pathData="M35,42 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="33"
+                android:startY="40"
+                android:endX="37"
+                android:endY="44"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFE082" />
+                <item android:offset="0.5" android:color="#FFB300" />
+                <item android:offset="1.0" android:color="#FF6F00" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Flash Specular Spot -->
+    <path
+        android:fillColor="#DDFFFFFF"
+        android:pathData="M34.2,41.2 m-0.8,0 a0.8,0.8 0 1,1 1.6,0 a0.8,0.8 0 1,1 -1.6,0" />
+
+    <!-- 8. 3D Multi-Layer Spherical Camera Lens Ring Stack -->
+    <!-- Layer A: Outer Lens Cast Shadow -->
+    <path
+        android:fillColor="#66000000"
+        android:pathData="M54,58 m-21,0 a21,21 0 1,1 42,0 a21,21 0 1,1 -42,0" />
+
+    <!-- Layer B: 3D Outer Metal Bezel Ring (Titanium Gunmetal) -->
+    <path android:pathData="M54,57 m-20,0 a20,20 0 1,1 40,0 a20,20 0 1,1 -40,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="38"
+                android:startY="40"
+                android:endX="70"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#78909C" />
+                <item android:offset="0.3" android:color="#37474F" />
+                <item android:offset="0.7" android:color="#263238" />
+                <item android:offset="1.0" android:color="#10171A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer C: Polished Chrome Accent Rim (Gleaming Bevel) -->
+    <path android:pathData="M54,57 m-17.5,0 a17.5,17.5 0 1,1 35,0 a17.5,17.5 0 1,1 -35,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="42"
+                android:endX="68"
+                android:endY="72"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="0.4" android:color="#B0BEC5" />
+                <item android:offset="0.7" android:color="#455A64" />
+                <item android:offset="1.0" android:color="#FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer D: Inner Optical Barrel (Deep Matte Ring) -->
+    <path android:pathData="M54,57 m-15,0 a15,15 0 1,1 30,0 a15,15 0 1,1 -30,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="42"
+                android:startY="45"
+                android:endX="66"
+                android:endY="69"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0D131F" />
+                <item android:offset="1.0" android:color="#1A2234" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer E: Vibrant 3D Cyan & Violet Optical Glass Iris (Curved Lens Core) -->
+    <path android:pathData="M54,57 m-12.5,0 a12.5,12.5 0 1,1 25,0 a12.5,12.5 0 1,1 -25,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="43"
+                android:startY="46"
+                android:endX="65"
+                android:endY="68"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#00E5FF" />
+                <item android:offset="0.35" android:color="#2979FF" />
+                <item android:offset="0.7" android:color="#7C4DFF" />
+                <item android:offset="1.0" android:color="#00B0FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer F: Deep Pupil Aperture Core -->
+    <path android:pathData="M54,57 m-7.5,0 a7.5,7.5 0 1,1 15,0 a7.5,7.5 0 1,1 -15,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="51"
+                android:endX="60"
+                android:endY="63"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#060911" />
+                <item android:offset="0.7" android:color="#0D1B2A" />
+                <item android:offset="1.0" android:color="#00E5FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer G: 3D Spherical Glass Curved Highlight Flare (Top-Left Arc) -->
+    <path android:pathData="M46,49 C49,46 54,45 59,46 C56,47 52,49 49,52 C47,55 46,58 46,61 C45,57 45,52 46,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="45"
+                android:startY="45"
+                android:endX="59"
+                android:endY="61"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#CCFFFFFF" />
+                <item android:offset="0.6" android:color="#6600E5FF" />
+                <item android:offset="1.0" android:color="#00000000" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Layer H: Primary Sharp Specular Hotspot Glint -->
+    <path
+        android:fillColor="#EEFFFFFF"
+        android:pathData="M48.5,51.5 m-2.2,0 a2.2,2.2 0 1,1 4.4,0 a2.2,2.2 0 1,1 -4.4,0" />
+
+    <!-- Layer I: Secondary Mini Specular Catchlight (Bottom-Right Reflection) -->
+    <path
+        android:fillColor="#8800E5FF"
+        android:pathData="M60.5,63.5 m-1.2,0 a1.2,1.2 0 1,1 2.4,0 a1.2,1.2 0 1,1 -2.4,0" />
+
+</vector>
